@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Ghiles Djennad
 
 🎓 Master's student in **Vision and Intelligent Machines (VMI)** at Université Paris Cité, France.
-💻 I work across the stack — **AI / Machine Learning**, **web** (Next.js, TypeScript) and **mobile** (Flutter) — and I like going low-level with **C / C++** systems projects.
+💻 I work across the stack - **AI / Machine Learning**, **web** (Next.js, TypeScript) and **mobile** (Flutter) - and I like going low-level with **C / C++** systems projects.
 🔭 Looking for a **2026–2027 work-study placement (alternance)** in AI / software development, in the Paris region.
 🌐 Portfolio: **[ghilesdjennad.dev](https://www.ghilesdjennad.dev)**
 
